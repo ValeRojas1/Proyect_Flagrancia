@@ -1,0 +1,11 @@
+{
+    "name": "fiscalia/flagrancia",
+    "description": "Sistema de Cuadro de Flagrancia",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^5.7"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
